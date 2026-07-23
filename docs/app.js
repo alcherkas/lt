@@ -389,12 +389,15 @@
       btn.addEventListener("click", () => selectDeck(key));
       pills.appendChild(btn);
     }
-    document.getElementById("search").addEventListener("input", (e) => {
-      state.search = e.target.value;
-      state.idx = 0;
-      buildQueue();
-      renderCard();
-    });
+    const searchEl = document.getElementById("search");
+    if (searchEl) {
+      searchEl.addEventListener("input", (e) => {
+        state.search = e.target.value;
+        state.idx = 0;
+        buildQueue();
+        renderCard();
+      });
+    }
     document.getElementById("shuffle").addEventListener("click", (e) => {
       state.shuffle = !state.shuffle;
       e.target.classList.toggle("active", state.shuffle);

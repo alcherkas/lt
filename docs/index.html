@@ -30,23 +30,33 @@
     }
   }
   * { box-sizing: border-box; }
+  html, body { height: 100%; }
   body {
     margin: 0;
-    min-height: 100dvh;
+    height: 100dvh;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: .9rem;
-    padding: 1.25rem 1rem 2rem;
+    gap: .6rem;
+    padding: .75rem .75rem calc(.6rem + env(safe-area-inset-bottom));
     background: var(--bg);
     color: var(--ink);
     font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+    touch-action: manipulation;
+    overflow: hidden;
   }
-  header { text-align: center; }
-  header h1 { margin: 0; font-size: 1.15rem; font-weight: 600; }
-  header p { margin: .25rem 0 0; font-size: .8rem; color: var(--muted); }
 
-  #decks, #subdecks { display: flex; flex-wrap: wrap; gap: .4rem; justify-content: center; }
+  #decks, #subdecks {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: .4rem;
+    max-width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    flex: none;
+  }
+  #decks::-webkit-scrollbar, #subdecks::-webkit-scrollbar { display: none; }
   #subdecks:empty { display: none; }
   .sub-pill { font-size: .72rem; padding: .28rem .65rem; }
   .deck-pill, #shuffle, #mode {
@@ -58,6 +68,8 @@
     background: var(--card-face);
     color: var(--muted);
     cursor: pointer;
+    white-space: nowrap;
+    touch-action: manipulation;
   }
   .deck-pill.active, #shuffle.active, #mode.active {
     background: var(--accent-soft);
@@ -65,24 +77,16 @@
     border-color: transparent;
     font-weight: 600;
   }
-  .toolbar { display: flex; gap: .4rem; align-items: center; width: min(420px, 92vw); }
-  #search {
-    flex: 1;
-    font: inherit;
-    font-size: .9rem;
-    padding: .45rem .8rem;
-    border-radius: 10px;
-    border: 1px solid var(--line);
-    background: var(--card-face);
-    color: var(--ink);
-    outline: none;
-  }
-  #search:focus { border-color: var(--accent); }
+  .toolbar { display: flex; gap: .4rem; align-items: center; flex: none; }
 
-  #card-holder { width: min(420px, 92vw); }
+  #card-holder {
+    width: min(420px, 100%);
+    flex: 1;
+    min-height: 0;
+    display: flex;
+  }
   .card-scene {
     width: 100%;
-    min-height: min(504px, 110vw);
     perspective: 1200px;
     cursor: pointer;
     -webkit-tap-highlight-color: transparent;
@@ -90,7 +94,9 @@
   .card {
     position: relative;
     width: 100%;
-    min-height: min(504px, 110vw);
+    height: 100%;
+    max-height: 620px;
+    margin: auto;
     transform-style: preserve-3d;
     transition: transform .55s cubic-bezier(.4, .1, .2, 1);
   }
@@ -139,42 +145,48 @@
   .hint { font-size: .78rem; color: var(--muted); text-align: center; }
   .empty { text-align: center; color: var(--muted); padding: 3rem 0; }
 
-  .controls { display: flex; gap: .5rem; width: min(420px, 92vw); }
+  .controls { display: flex; gap: .5rem; width: min(420px, 100%); flex: none; }
   .controls button {
     flex: 1;
     font: inherit;
-    font-size: .9rem;
-    padding: .55rem 0;
-    border-radius: 12px;
+    font-size: 1rem;
+    min-height: 48px;
+    border-radius: 14px;
     border: 1px solid var(--line);
     background: var(--card-face);
     color: var(--ink);
     cursor: pointer;
+    touch-action: manipulation;
   }
   #again { color: var(--accent); }
   #know { background: var(--accent); color: #fff; border-color: transparent; }
-  .navrow { display: flex; align-items: center; gap: .8rem; color: var(--muted); font-size: .85rem; }
+  .navrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .8rem;
+    color: var(--muted);
+    font-size: .78rem;
+    flex: none;
+    flex-wrap: wrap;
+  }
   .navrow button {
     font: inherit;
     background: none;
     border: none;
     color: var(--accent);
-    font-size: 1.3rem;
+    font-size: 1.25rem;
     cursor: pointer;
-    padding: .2rem .6rem;
+    padding: .1rem .6rem;
+    touch-action: manipulation;
   }
-  #stats { font-size: .78rem; color: var(--muted); }
+  #stats { color: var(--muted); }
 </style>
 </head>
 <body>
-<header>
-  <h1>Литовские карточки</h1>
-  <p>Карточка — переворот по клику · «1» ещё раз · «2» знаю · ←/→ листать</p>
-</header>
 <div id="decks"></div>
 <div id="subdecks"></div>
 <div class="toolbar">
-  <input id="search" type="search" placeholder="Поиск: слово, форма или перевод…">
   <button id="mode" title="Повторение по расписанию / все карточки">Повторение</button>
   <button id="shuffle" title="Перемешать">⤨</button>
 </div>
@@ -187,8 +199,8 @@
   <button id="prev" aria-label="Назад">←</button>
   <span id="counter">0 / 0</span>
   <button id="next" aria-label="Вперёд">→</button>
+  <span id="stats"></span>
 </div>
-<div id="stats"></div>
 
 <script src="data/meta.js"></script>
 <script src="data/verbs.js"></script>
