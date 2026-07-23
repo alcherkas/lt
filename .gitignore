@@ -1,0 +1,10 @@
+.DS_Store
+.venv/
+build/*
+!build/review_junk.csv
+!build/review_conflicts.csv
+# результаты модельных агентов: 03b читает их при пересборке
+!build/out_translate_*.json
+!build/out_triage_*.json
+!build/out_verify_*.json
+__pycache__/

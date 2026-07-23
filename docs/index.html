@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Литовские карточки</title>
+<style>
+  :root {
+    --bg: #f4f1ea;
+    --card-face: #ffffff;
+    --card-back: #fffdf7;
+    --ink: #2b2a26;
+    --muted: #7a766c;
+    --accent: #b3452c;
+    --accent-soft: #f3ddd5;
+    --line: #e5e0d5;
+    --shadow: 0 10px 30px rgba(43, 42, 38, .12), 0 2px 6px rgba(43, 42, 38, .08);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1e1d1a;
+      --card-face: #2a2925;
+      --card-back: #2e2c27;
+      --ink: #ece8de;
+      --muted: #a39e91;
+      --accent: #e07b5d;
+      --accent-soft: #4a332b;
+      --line: #3d3b34;
+      --shadow: 0 10px 30px rgba(0, 0, 0, .45), 0 2px 6px rgba(0, 0, 0, .3);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .9rem;
+    padding: 1.25rem 1rem 2rem;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  header { text-align: center; }
+  header h1 { margin: 0; font-size: 1.15rem; font-weight: 600; }
+  header p { margin: .25rem 0 0; font-size: .8rem; color: var(--muted); }
+
+  #decks, #subdecks { display: flex; flex-wrap: wrap; gap: .4rem; justify-content: center; }
+  #subdecks:empty { display: none; }
+  .sub-pill { font-size: .72rem; padding: .28rem .65rem; }
+  .deck-pill, #shuffle, #mode {
+    font: inherit;
+    font-size: .8rem;
+    padding: .35rem .8rem;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--card-face);
+    color: var(--muted);
+    cursor: pointer;
+  }
+  .deck-pill.active, #shuffle.active, #mode.active {
+    background: var(--accent-soft);
+    color: var(--accent);
+    border-color: transparent;
+    font-weight: 600;
+  }
+  .toolbar { display: flex; gap: .4rem; align-items: center; width: min(420px, 92vw); }
+  #search {
+    flex: 1;
+    font: inherit;
+    font-size: .9rem;
+    padding: .45rem .8rem;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    background: var(--card-face);
+    color: var(--ink);
+    outline: none;
+  }
+  #search:focus { border-color: var(--accent); }
+
+  #card-holder { width: min(420px, 92vw); }
+  .card-scene {
+    width: 100%;
+    min-height: min(504px, 110vw);
+    perspective: 1200px;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .card {
+    position: relative;
+    width: 100%;
+    min-height: min(504px, 110vw);
+    transform-style: preserve-3d;
+    transition: transform .55s cubic-bezier(.4, .1, .2, 1);
+  }
+  .card-scene.flipped .card { transform: rotateY(180deg); }
+  .side {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.25rem;
+    overflow-y: auto;
+  }
+  .front { background: var(--card-face); gap: .65rem; text-align: center; }
+  .front .inf { font-size: clamp(1.6rem, 8vw, 2.4rem); font-weight: 700; letter-spacing: .01em; }
+  .front .ru { font-size: 1.2rem; color: var(--muted); }
+  .front .ipa { font-size: 1rem; color: var(--accent); }
+  .badges { display: flex; flex-wrap: wrap; gap: .35rem; justify-content: center; }
+  .badge {
+    font-size: .75rem;
+    padding: .3rem .7rem;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .unv { font-size: .7rem; color: var(--muted); }
+  .back { background: var(--card-back); transform: rotateY(180deg); gap: .8rem; }
+  .back .inf { font-size: 1.05rem; font-weight: 700; text-align: center; }
+  .back .inf span { color: var(--muted); font-weight: 400; }
+  .parts { font-size: .85rem; color: var(--muted); }
+  table { border-collapse: collapse; width: 100%; font-size: clamp(.74rem, 3.2vw, .92rem); }
+  th, td { padding: .34em .45em; text-align: left; white-space: nowrap; }
+  thead th { color: var(--accent); font-weight: 600; border-bottom: 1px solid var(--line); }
+  tbody tr:nth-child(even) { background: color-mix(in srgb, var(--line) 35%, transparent); }
+  td.person { color: var(--muted); }
+  details.refl { width: 100%; font-size: .85rem; }
+  details.refl summary { cursor: pointer; color: var(--accent); margin-bottom: .3rem; }
+  .simpleback { font-size: 1.4rem; text-align: center; }
+  .hint { font-size: .78rem; color: var(--muted); text-align: center; }
+  .empty { text-align: center; color: var(--muted); padding: 3rem 0; }
+
+  .controls { display: flex; gap: .5rem; width: min(420px, 92vw); }
+  .controls button {
+    flex: 1;
+    font: inherit;
+    font-size: .9rem;
+    padding: .55rem 0;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    background: var(--card-face);
+    color: var(--ink);
+    cursor: pointer;
+  }
+  #again { color: var(--accent); }
+  #know { background: var(--accent); color: #fff; border-color: transparent; }
+  .navrow { display: flex; align-items: center; gap: .8rem; color: var(--muted); font-size: .85rem; }
+  .navrow button {
+    font: inherit;
+    background: none;
+    border: none;
+    color: var(--accent);
+    font-size: 1.3rem;
+    cursor: pointer;
+    padding: .2rem .6rem;
+  }
+  #stats { font-size: .78rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Литовские карточки</h1>
+  <p>Карточка — переворот по клику · «1» ещё раз · «2» знаю · ←/→ листать</p>
+</header>
+<div id="decks"></div>
+<div id="subdecks"></div>
+<div class="toolbar">
+  <input id="search" type="search" placeholder="Поиск: слово, форма или перевод…">
+  <button id="mode" title="Повторение по расписанию / все карточки">Повторение</button>
+  <button id="shuffle" title="Перемешать">⤨</button>
+</div>
+<div id="card-holder"></div>
+<div class="controls">
+  <button id="again">Ещё раз</button>
+  <button id="know">Знаю</button>
+</div>
+<div class="navrow">
+  <button id="prev" aria-label="Назад">←</button>
+  <span id="counter">0 / 0</span>
+  <button id="next" aria-label="Вперёд">→</button>
+</div>
+<div id="stats"></div>
+
+<script src="data/meta.js"></script>
+<script src="data/verbs.js"></script>
+<script src="data/nouns.js"></script>
+<script src="data/adjectives.js"></script>
+<script src="data/function_words.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

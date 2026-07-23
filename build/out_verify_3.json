@@ -1,0 +1,843 @@
+[
+{
+"key": "netinkamas|adj",
+"ok": true
+},
+{
+"key": "netoli|adv",
+"ok": true
+},
+{
+"key": "neurologas|noun",
+"ok": true
+},
+{
+"key": "neurologė|noun",
+"ok": true
+},
+{
+"key": "nešalti|verb",
+"ok": true
+},
+{
+"key": "nešioti|verb",
+"ok": true
+},
+{
+"key": "neštis|verb",
+"ok": true
+},
+{
+"key": "norma|noun",
+"ok": true
+},
+{
+"key": "norvegiškai|adv",
+"ok": true
+},
+{
+"key": "nosinis|adj",
+"ok": true
+},
+{
+"key": "nosytė|noun",
+"ok": true
+},
+{
+"key": "nubėgti|verb",
+"ok": true
+},
+{
+"key": "nudažyti|verb",
+"ok": true
+},
+{
+"key": "nukeliauti|verb",
+"ok": true
+},
+{
+"key": "nulipti|verb",
+"ok": true
+},
+{
+"key": "nulupti|verb",
+"ok": true
+},
+{
+"key": "nunešti|verb",
+"ok": true
+},
+{
+"key": "nuomininkas|noun",
+"ok": true
+},
+{
+"key": "nuomonė|noun",
+"ok": true
+},
+{
+"key": "nuomoti|verb",
+"ok": true
+},
+{
+"key": "nuosaka|noun",
+"ok": true
+},
+{
+"key": "nuoseklus|adj",
+"ok": true
+},
+{
+"key": "nupasakoti|verb",
+"ok": true
+},
+{
+"key": "nupiešti|verb",
+"ok": true
+},
+{
+"key": "nupinti|verb",
+"ok": true
+},
+{
+"key": "nupirkti|verb",
+"ok": true
+},
+{
+"key": "nuplaukti|verb",
+"ok": true
+},
+{
+"key": "nuplauti|verb",
+"ok": true
+},
+{
+"key": "nuplėšti|verb",
+"ok": true
+},
+{
+"key": "nuraminti|verb",
+"ok": true
+},
+{
+"key": "nurodymas|noun",
+"ok": true
+},
+{
+"key": "nusiauti|verb",
+"ok": true
+},
+{
+"key": "nusifotografuoti|verb",
+"ok": true
+},
+{
+"key": "nusiimti|verb",
+"ok": true
+},
+{
+"key": "nusileisti|verb",
+"ok": true
+},
+{
+"key": "nusipirkti|verb",
+"ok": true
+},
+{
+"key": "nusirengti|verb",
+"ok": true
+},
+{
+"key": "nusišypsoti|verb",
+"ok": true
+},
+{
+"key": "nuspręsti|verb",
+"ok": true
+},
+{
+"key": "nuspėti|verb",
+"ok": true
+},
+{
+"key": "nutikti|verb",
+"ok": true
+},
+{
+"key": "nučiuožti|verb",
+"ok": true
+},
+{
+"key": "odinis|adj",
+"ok": true
+},
+{
+"key": "odontologas|noun",
+"ok": true
+},
+{
+"key": "odontologė|noun",
+"ok": true
+},
+{
+"key": "oftalmologas|noun",
+"ok": true
+},
+{
+"key": "oftalmologė|noun",
+"ok": true
+},
+{
+"key": "ogi|particle",
+"ok": true
+},
+{
+"key": "oi|intj",
+"ok": true
+},
+{
+"key": "omletas|noun",
+"ok": true
+},
+{
+"key": "opera|noun",
+"ok": true
+},
+{
+"key": "organas|noun",
+"ok": true
+},
+{
+"key": "organizatorius|noun",
+"ok": true
+},
+{
+"key": "originalas|noun",
+"ok": true
+},
+{
+"key": "orkaitė|noun",
+"ok": true
+},
+{
+"key": "otas|noun",
+"ok": false,
+"ru": "тюрбо; калкан"
+},
+{
+"key": "paauglys|noun",
+"ok": true
+},
+{
+"key": "pabaigti|verb",
+"ok": true
+},
+{
+"key": "pabraukti|verb",
+"ok": true
+},
+{
+"key": "padaras|noun",
+"ok": true
+},
+{
+"key": "padavėjas|noun",
+"ok": true
+},
+{
+"key": "padavėja|noun",
+"ok": true
+},
+{
+"key": "padovanoti|verb",
+"ok": true
+},
+{
+"key": "padėkoti|verb",
+"ok": true
+},
+{
+"key": "pagaliau|adv",
+"ok": true
+},
+{
+"key": "pagalvoti|verb",
+"ok": true
+},
+{
+"key": "pagal|prep",
+"ok": true
+},
+{
+"key": "pageidauti|verb",
+"ok": true
+},
+{
+"key": "pageidavimas|noun",
+"ok": true
+},
+{
+"key": "pagerbti|verb",
+"ok": true
+},
+{
+"key": "pagirti|verb",
+"ok": true
+},
+{
+"key": "pakakti|verb",
+"ok": true
+},
+{
+"key": "pakalbėti|verb",
+"ok": true
+},
+{
+"key": "pakeliauti|verb",
+"ok": true
+},
+{
+"key": "pakelis|noun",
+"ok": true
+},
+{
+"key": "paklausyti|verb",
+"ok": true
+},
+{
+"key": "pakrantė|noun",
+"ok": true
+},
+{
+"key": "pakuoti|verb",
+"ok": true
+},
+{
+"key": "pakuotė|noun",
+"ok": true
+},
+{
+"key": "palaidinė|noun",
+"ok": true
+},
+{
+"key": "palaikyti|verb",
+"ok": true
+},
+{
+"key": "palapinė|noun",
+"ok": true
+},
+{
+"key": "palata|noun",
+"ok": true
+},
+{
+"key": "palaukė|noun",
+"ok": true
+},
+{
+"key": "pala|verb",
+"ok": true
+},
+{
+"key": "paleisti|verb",
+"ok": true
+},
+{
+"key": "palinkėti|verb",
+"ok": true
+},
+{
+"key": "palydėti|verb",
+"ok": true
+},
+{
+"key": "palyti|verb",
+"ok": true
+},
+{
+"key": "palėpė|noun",
+"ok": true
+},
+{
+"key": "pamaitinti|verb",
+"ok": true
+},
+{
+"key": "pamiškė|noun",
+"ok": true
+},
+{
+"key": "panelė|noun",
+"ok": true
+},
+{
+"key": "papietauti|verb",
+"ok": true
+},
+{
+"key": "paprastas|adj",
+"ok": true
+},
+{
+"key": "paprašyti|verb",
+"ok": true
+},
+{
+"key": "papuošalas|noun",
+"ok": true
+},
+{
+"key": "para|noun",
+"ok": true
+},
+{
+"key": "parbėgti|verb",
+"ok": true
+},
+{
+"key": "pareiti|verb",
+"ok": true
+},
+{
+"key": "parinkti|verb",
+"ok": true
+},
+{
+"key": "parkas|noun",
+"ok": true
+},
+{
+"key": "parkeris|noun",
+"ok": true
+},
+{
+"key": "parnešti|verb",
+"ok": true
+},
+{
+"key": "paroda|noun",
+"ok": true
+},
+{
+"key": "parodomasis|adj",
+"ok": true
+},
+{
+"key": "parsinešti|verb",
+"ok": true
+},
+{
+"key": "paruošti|verb",
+"ok": true
+},
+{
+"key": "parvažiuoti|verb",
+"ok": true
+},
+{
+"key": "pasakojimas|noun",
+"ok": true
+},
+{
+"key": "pasekti|verb",
+"ok": true
+},
+{
+"key": "pasibaigti|verb",
+"ok": true
+},
+{
+"key": "pasidalinti|verb",
+"ok": true
+},
+{
+"key": "pasidžiaugti|verb",
+"ok": true
+},
+{
+"key": "pasiekti|verb",
+"ok": true
+},
+{
+"key": "pasigarsinti|verb",
+"ok": true
+},
+{
+"key": "pasiilgti|verb",
+"ok": true
+},
+{
+"key": "pasijuokti|verb",
+"ok": true
+},
+{
+"key": "pasikalbėti|verb",
+"ok": true
+},
+{
+"key": "pasikonsultuoti|verb",
+"ok": true
+},
+{
+"key": "pasilinksminti|verb",
+"ok": true
+},
+{
+"key": "pasimatymas|noun",
+"ok": true
+},
+{
+"key": "pasirašyti|verb",
+"ok": true
+},
+{
+"key": "pasiruošti|verb",
+"ok": true
+},
+{
+"key": "pasirąžyti|verb",
+"ok": true
+},
+{
+"key": "pasisekti|verb",
+"ok": true
+},
+{
+"key": "pasiskolinti|verb",
+"ok": true
+},
+{
+"key": "pasisveikinti|verb",
+"ok": true
+},
+{
+"key": "pasitarti|verb",
+"ok": true
+},
+{
+"key": "pasiteirauti|verb",
+"ok": true
+},
+{
+"key": "pasitikti|verb",
+"ok": true
+},
+{
+"key": "pasivaikščioti|verb",
+"ok": true
+},
+{
+"key": "pasiūlymas|noun",
+"ok": true
+},
+{
+"key": "pasiūti|verb",
+"ok": true
+},
+{
+"key": "paskambinti|verb",
+"ok": true
+},
+{
+"key": "paskirtis|noun",
+"ok": true
+},
+{
+"key": "paskola|noun",
+"ok": true
+},
+{
+"key": "paskolinti|verb",
+"ok": true
+},
+{
+"key": "paslėpti|verb",
+"ok": true
+},
+{
+"key": "pasodinti|verb",
+"ok": true
+},
+{
+"key": "pastaba|noun",
+"ok": true
+},
+{
+"key": "pasta|noun",
+"ok": true
+},
+{
+"key": "pastogė|noun",
+"ok": true
+},
+{
+"key": "pastovėti|verb",
+"ok": true
+},
+{
+"key": "pastraipa|noun",
+"ok": true
+},
+{
+"key": "pasveikinti|verb",
+"ok": true
+},
+{
+"key": "pas|prep",
+"ok": true
+},
+{
+"key": "pasėdėti|verb",
+"ok": true
+},
+{
+"key": "patiekalas|noun",
+"ok": true
+},
+{
+"key": "patikrinti|verb",
+"ok": true
+},
+{
+"key": "patikti|verb",
+"ok": true
+},
+{
+"key": "patirtis|noun",
+"ok": true
+},
+{
+"key": "paupys|noun",
+"ok": true
+},
+{
+"key": "pavadinti|verb",
+"ok": true
+},
+{
+"key": "pavaduotojas|noun",
+"ok": true
+},
+{
+"key": "pavaišinti|verb",
+"ok": true
+},
+{
+"key": "pavargti|verb",
+"ok": true
+},
+{
+"key": "pavargęs|adj",
+"ok": true
+},
+{
+"key": "pavartoti|verb",
+"ok": true
+},
+{
+"key": "pavasariškas|adj",
+"ok": true
+},
+{
+"key": "pavažiuoti|verb",
+"ok": true
+},
+{
+"key": "paveikslas|noun",
+"ok": true
+},
+{
+"key": "paveikslėlis|noun",
+"ok": true
+},
+{
+"key": "pavogti|verb",
+"ok": true
+},
+{
+"key": "pavėluoti|verb",
+"ok": true
+},
+{
+"key": "pačiam|adv",
+"ok": true
+},
+{
+"key": "pačiam|pron",
+"ok": true
+},
+{
+"key": "pačiūža|noun",
+"ok": true
+},
+{
+"key": "pašokti|verb",
+"ok": true
+},
+{
+"key": "pažadinti|verb",
+"ok": true
+},
+{
+"key": "pažiūrėti|verb",
+"ok": true
+},
+{
+"key": "pažymėti|verb",
+"ok": true
+},
+{
+"key": "pelenai|noun",
+"ok": true
+},
+{
+"key": "pelytė|noun",
+"ok": true
+},
+{
+"key": "penas|noun",
+"ok": true
+},
+{
+"key": "penkeri|num",
+"ok": true
+},
+{
+"key": "periodika|noun",
+"ok": true
+},
+{
+"key": "pernai|adv",
+"ok": true
+},
+{
+"key": "pernakvoti|verb",
+"ok": true
+},
+{
+"key": "pernykštis|adj",
+"ok": true
+},
+{
+"key": "persišaldyti|verb",
+"ok": true
+},
+{
+"key": "perskaityti|verb",
+"ok": true
+},
+{
+"key": "perspektyva|noun",
+"ok": true
+},
+{
+"key": "persėsti|verb",
+"ok": true
+},
+{
+"key": "pertrauka|noun",
+"ok": true
+},
+{
+"key": "pervažiuoti|verb",
+"ok": true
+},
+{
+"key": "peršalti|verb",
+"ok": true
+},
+{
+"key": "petražolė|noun",
+"ok": true
+},
+{
+"key": "pečius|noun",
+"ok": true
+},
+{
+"key": "pietauti|verb",
+"ok": true
+},
+{
+"key": "pietryčiai|noun",
+"ok": true
+},
+{
+"key": "pievagrybis|noun",
+"ok": true
+},
+{
+"key": "pieva|noun",
+"ok": true
+},
+{
+"key": "pikantiškas|adj",
+"ok": true
+},
+{
+"key": "pilka|noun",
+"ok": true
+},
+{
+"key": "piltis|verb",
+"ok": true
+},
+{
+"key": "pilvas|noun",
+"ok": true
+},
+{
+"key": "piniginis|adj",
+"ok": true
+},
+{
+"key": "pipiras|noun",
+"ok": true
+},
+{
+"key": "pirktis|verb",
+"ok": true
+},
+{
+"key": "pirkėjas|noun",
+"ok": true
+},
+{
+"key": "pirmais|adj",
+"ok": true
+},
+{
+"key": "pirma|adj",
+"ok": true
+},
+{
+"key": "pirtis|noun",
+"ok": true
+},
+{
+"key": "pirštinė|noun",
+"ok": true
+},
+{
+"key": "plastikinis|adj",
+"ok": true
+},
+{
+"key": "plautis|noun",
+"ok": true
+},
+{
+"key": "plepėti|verb",
+"ok": true
+},
+{
+"key": "pliaukšt|intj",
+"ok": true
+},
+{
+"key": "pliažas|noun",
+"ok": true
+}
+]

@@ -1,0 +1,842 @@
+[
+{
+"key": "striukė|noun",
+"ok": true
+},
+{
+"key": "studentė|noun",
+"ok": true
+},
+{
+"key": "studijuoti|verb",
+"ok": true
+},
+{
+"key": "suaugęs|adj",
+"ok": true
+},
+{
+"key": "sudaužyti|verb",
+"ok": true
+},
+{
+"key": "sudie|intj",
+"ok": true
+},
+{
+"key": "sudėtingas|adj",
+"ok": true
+},
+{
+"key": "sugadinti|verb",
+"ok": true
+},
+{
+"key": "sugalvoti|verb",
+"ok": true
+},
+{
+"key": "sugauti|verb",
+"ok": true
+},
+{
+"key": "sugrupuoti|verb",
+"ok": true
+},
+{
+"key": "sugyventi|verb",
+"ok": true
+},
+{
+"key": "sujungti|verb",
+"ok": true
+},
+{
+"key": "sukelti|verb",
+"ok": true
+},
+{
+"key": "suktis|noun",
+"ok": true
+},
+{
+"key": "suktis|verb",
+"ok": true
+},
+{
+"key": "sulipti|verb",
+"ok": true
+},
+{
+"key": "sultinys|noun",
+"ok": true
+},
+{
+"key": "sumedžioti|verb",
+"ok": true
+},
+{
+"key": "sumuštinis|adj",
+"ok": true
+},
+{
+"key": "sumuštinis|noun",
+"ok": true
+},
+{
+"key": "sunkiai|adv",
+"ok": true
+},
+{
+"key": "suolelis|noun",
+"ok": true
+},
+{
+"key": "supakuoti|verb",
+"ok": true
+},
+{
+"key": "supažindinti|verb",
+"ok": true
+},
+{
+"key": "supjaustyti|verb",
+"ok": true
+},
+{
+"key": "suplakti|verb",
+"ok": true
+},
+{
+"key": "suplanuoti|verb",
+"ok": true
+},
+{
+"key": "supti|verb",
+"ok": true
+},
+{
+"key": "supykti|verb",
+"ok": true
+},
+{
+"key": "suremontuoti|verb",
+"ok": true
+},
+{
+"key": "surišti|verb",
+"ok": true
+},
+{
+"key": "susapnuoti|verb",
+"ok": true
+},
+{
+"key": "susegti|verb",
+"ok": true
+},
+{
+"key": "susidėti|verb",
+"ok": true
+},
+{
+"key": "susijaudinti|verb",
+"ok": true
+},
+{
+"key": "susijęs|adj",
+"ok": true
+},
+{
+"key": "susikalbėti|verb",
+"ok": true
+},
+{
+"key": "susikurti|verb",
+"ok": true
+},
+{
+"key": "susilaukti|verb",
+"ok": true
+},
+{
+"key": "susilaužti|verb",
+"ok": true
+},
+{
+"key": "susilaužyti|verb",
+"ok": true
+},
+{
+"key": "susipažinti|verb",
+"ok": true
+},
+{
+"key": "susipykti|verb",
+"ok": true
+},
+{
+"key": "susirinkimas|noun",
+"ok": true
+},
+{
+"key": "susirinkti|verb",
+"ok": true
+},
+{
+"key": "susisukti|verb",
+"ok": true
+},
+{
+"key": "susitarti|verb",
+"ok": true
+},
+{
+"key": "susitikti|verb",
+"ok": true
+},
+{
+"key": "susituokti|verb",
+"ok": true
+},
+{
+"key": "susižeisti|verb",
+"ok": true
+},
+{
+"key": "suspindėti|verb",
+"ok": true
+},
+{
+"key": "sustiprėti|verb",
+"ok": true
+},
+{
+"key": "susukti|verb",
+"ok": true
+},
+{
+"key": "sutartis|noun",
+"ok": true
+},
+{
+"key": "sutemti|verb",
+"ok": true
+},
+{
+"key": "sutikimas|noun",
+"ok": true
+},
+{
+"key": "sutvarkyti|verb",
+"ok": true
+},
+{
+"key": "sutūpti|verb",
+"ok": true
+},
+{
+"key": "suvažiuoti|verb",
+"ok": true
+},
+{
+"key": "suvokti|verb",
+"ok": true
+},
+{
+"key": "suvynioti|verb",
+"ok": true
+},
+{
+"key": "sušukuoti|verb",
+"ok": true
+},
+{
+"key": "sužinoti|verb",
+"ok": true
+},
+{
+"key": "sužymėti|verb",
+"ok": true
+},
+{
+"key": "sveikinimas|noun",
+"ok": true
+},
+{
+"key": "sveiki|adv",
+"ok": true
+},
+{
+"key": "svetainė|noun",
+"ok": true
+},
+{
+"key": "svetimas|adj",
+"ok": true
+},
+{
+"key": "svogūnas|noun",
+"ok": true
+},
+{
+"key": "sąlyga|noun",
+"ok": true
+},
+{
+"key": "sąsiuvinis|noun",
+"ok": true
+},
+{
+"key": "sąskaita|noun",
+"ok": true
+},
+{
+"key": "sėstis|verb",
+"ok": true
+},
+{
+"key": "tada|adv",
+"ok": true
+},
+{
+"key": "taigi|particle",
+"ok": true
+},
+{
+"key": "tam|adv",
+"ok": true
+},
+{
+"key": "tam|pron",
+"ok": true
+},
+{
+"key": "tapatybė|noun",
+"ok": true
+},
+{
+"key": "tapytoja|noun",
+"ok": true
+},
+{
+"key": "tara|noun",
+"ok": true
+},
+{
+"key": "tariamas|adj",
+"ok": true
+},
+{
+"key": "tartis|verb",
+"ok": true
+},
+{
+"key": "taukšti|verb",
+"ok": true
+},
+{
+"key": "taurė|noun",
+"ok": true
+},
+{
+"key": "tautinis|adj",
+"ok": true
+},
+{
+"key": "tautiškas|adj",
+"ok": true
+},
+{
+"key": "taškas|noun",
+"ok": true
+},
+{
+"key": "tegu|particle",
+"ok": true
+},
+{
+"key": "teiginys|noun",
+"ok": true
+},
+{
+"key": "teirautis|verb",
+"ok": true
+},
+{
+"key": "teisininkas|noun",
+"ok": true
+},
+{
+"key": "tekėti|verb",
+"ok": true
+},
+{
+"key": "telefonas|noun",
+"ok": true
+},
+{
+"key": "televizija|noun",
+"ok": true
+},
+{
+"key": "tema|noun",
+"ok": true
+},
+{
+"key": "tenisas|noun",
+"ok": true
+},
+{
+"key": "terminis|adj",
+"ok": true
+},
+{
+"key": "teta|noun",
+"ok": true
+},
+{
+"key": "tetulė|noun",
+"ok": true
+},
+{
+"key": "te|intj",
+"ok": true
+},
+{
+"key": "te|particle",
+"ok": true
+},
+{
+"key": "tiekti|verb",
+"ok": true
+},
+{
+"key": "tiesioginis|adj",
+"ok": true
+},
+{
+"key": "tikslas|noun",
+"ok": true
+},
+{
+"key": "tikti|verb",
+"ok": true
+},
+{
+"key": "tikėtis|verb",
+"ok": true
+},
+{
+"key": "tingėti|verb",
+"ok": true
+},
+{
+"key": "tinkamas|adj",
+"ok": true
+},
+{
+"key": "tipas|noun",
+"ok": true
+},
+{
+"key": "tiražas|noun",
+"ok": true
+},
+{
+"key": "toks|adj",
+"ok": true
+},
+{
+"key": "toks|pron",
+"ok": true
+},
+{
+"key": "toli|adv",
+"ok": true
+},
+{
+"key": "tolus|adj",
+"ok": true
+},
+{
+"key": "tolyn|adv",
+"ok": true
+},
+{
+"key": "tortas|noun",
+"ok": true
+},
+{
+"key": "to|pron",
+"ok": true
+},
+{
+"key": "tramvajus|noun",
+"ok": true
+},
+{
+"key": "traškutis|noun",
+"ok": true
+},
+{
+"key": "treji|num",
+"ok": true
+},
+{
+"key": "treti|adj",
+"ok": true
+},
+{
+"key": "triukšmas|noun",
+"ok": true
+},
+{
+"key": "triukšmingas|adj",
+"ok": true
+},
+{
+"key": "troškinys|noun",
+"ok": true
+},
+{
+"key": "trukmė|noun",
+"ok": true
+},
+{
+"key": "trukti|verb",
+"ok": true
+},
+{
+"key": "truputis|noun",
+"ok": true
+},
+{
+"key": "trūkstamas|adj",
+"ok": true
+},
+{
+"key": "trūkti|verb",
+"ok": true
+},
+{
+"key": "tualetinis|adj",
+"ok": true
+},
+{
+"key": "tulis|noun",
+"ok": true
+},
+{
+"key": "tuojaus|adv",
+"ok": true
+},
+{
+"key": "tuoktis|verb",
+"ok": true
+},
+{
+"key": "tupėti|verb",
+"ok": true
+},
+{
+"key": "turbūt|adv",
+"ok": true
+},
+{
+"key": "turintis|verb",
+"ok": true
+},
+{
+"key": "turinys|noun",
+"ok": true
+},
+{
+"key": "turėtas|verb",
+"ok": true
+},
+{
+"key": "tvankus|adj",
+"ok": true
+},
+{
+"key": "tvarkaraštis|noun",
+"ok": true
+},
+{
+"key": "tvarstis|noun",
+"ok": true
+},
+{
+"key": "tylus|adj",
+"ok": true
+},
+{
+"key": "tėtis|noun",
+"ok": true
+},
+{
+"key": "tėvelis|noun",
+"ok": true
+},
+{
+"key": "ui|intj",
+"ok": true
+},
+{
+"key": "ukrainietis|noun",
+"ok": true
+},
+{
+"key": "ulbėti|verb",
+"ok": true
+},
+{
+"key": "universitetinis|adj",
+"ok": true
+},
+{
+"key": "urgzti|verb",
+"ok": true
+},
+{
+"key": "urna|noun",
+"ok": true
+},
+{
+"key": "usnis|noun",
+"ok": true
+},
+{
+"key": "užbarstyti|verb",
+"ok": true
+},
+{
+"key": "uždegimas|noun",
+"ok": true
+},
+{
+"key": "uždegti|verb",
+"ok": true
+},
+{
+"key": "užduotis|noun",
+"ok": true
+},
+{
+"key": "užkandis|noun",
+"ok": true
+},
+{
+"key": "užklijuoti|verb",
+"ok": true
+},
+{
+"key": "užlipti|verb",
+"ok": true
+},
+{
+"key": "užmiestis|noun",
+"ok": true
+},
+{
+"key": "užmigti|verb",
+"ok": true
+},
+{
+"key": "užpildyti|verb",
+"ok": true
+},
+{
+"key": "užrakinti|verb",
+"ok": true
+},
+{
+"key": "užrašyti|verb",
+"ok": true
+},
+{
+"key": "užsienis|noun",
+"ok": true
+},
+{
+"key": "užsiregistruoti|verb",
+"ok": true
+},
+{
+"key": "užtrauktukas|noun",
+"ok": true
+},
+{
+"key": "užuolaida|noun",
+"ok": true
+},
+{
+"key": "užvažiuoti|verb",
+"ok": true
+},
+{
+"key": "vadovėlis|noun",
+"ok": true
+},
+{
+"key": "vadybininkas|noun",
+"ok": true
+},
+{
+"key": "vadybininkė|noun",
+"ok": true
+},
+{
+"key": "vaidmuo|noun",
+"ok": true
+},
+{
+"key": "vaikelis|noun",
+"ok": true
+},
+{
+"key": "vaikutis|noun",
+"ok": true
+},
+{
+"key": "vainikas|noun",
+"ok": true
+},
+{
+"key": "vainikėlis|noun",
+"ok": true
+},
+{
+"key": "vairuotojas|noun",
+"ok": true
+},
+{
+"key": "vaistažolė|noun",
+"ok": true
+},
+{
+"key": "vaišės|noun",
+"ok": true
+},
+{
+"key": "vaje|intj",
+"ok": true
+},
+{
+"key": "vakarieniauti|verb",
+"ok": true
+},
+{
+"key": "vakarinis|adj",
+"ok": true
+},
+{
+"key": "vakaronė|noun",
+"ok": true
+},
+{
+"key": "vakarėlis|noun",
+"ok": true
+},
+{
+"key": "valgius|verb",
+"ok": true
+},
+{
+"key": "valgytas|verb",
+"ok": true
+},
+{
+"key": "valio|intj",
+"ok": true
+},
+{
+"key": "valiuta|noun",
+"ok": true
+},
+{
+"key": "valstybinis|adj",
+"ok": true
+},
+{
+"key": "valytis|verb",
+"ok": true
+},
+{
+"key": "vardadienis|noun",
+"ok": true
+},
+{
+"key": "vardan|prep",
+"ok": true
+},
+{
+"key": "varnelė|noun",
+"ok": true
+},
+{
+"key": "varpelis|noun",
+"ok": true
+},
+{
+"key": "vartai|noun",
+"ok": true
+},
+{
+"key": "varteliai|noun",
+"ok": true
+},
+{
+"key": "vartojimas|noun",
+"ok": true
+},
+{
+"key": "varžybos|noun",
+"ok": true
+},
+{
+"key": "vasarinis|adj",
+"ok": true
+},
+{
+"key": "vata|noun",
+"ok": true
+},
+{
+"key": "vaza|noun",
+"ok": true
+},
+{
+"key": "va|intj",
+"ok": true
+},
+{
+"key": "va|verb",
+"ok": true
+},
+{
+"key": "važinėti|verb",
+"ok": true
+},
+{
+"key": "važiuoti|verb",
+"ok": true
+},
+{
+"key": "vedėja|noun",
+"ok": true
+},
+{
+"key": "veidukas|noun",
+"ok": true
+},
+{
+"key": "ventiliatorius|noun",
+"ok": true
+},
+{
+"key": "verba|noun",
+"ok": true
+}
+]
